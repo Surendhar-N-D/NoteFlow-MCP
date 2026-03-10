@@ -1,0 +1,1 @@
+"""noteflow-mcp package."""
